@@ -1,5 +1,9 @@
 # GRANITE & GLASS — Curling
 
+[![make.fun · best-curling-game-20261228-2125](https://make.fun/badge/best-curling-game-20261228-2125.svg)](https://make.fun/bounty/best-curling-game-20261228-2125?utm_source=github&utm_medium=readme&utm_campaign=best-curling-game-20261228-2125)
+[![rank](https://make.fun/badge/best-curling-game-20261228-2125/qai4568884/granite-and-glass-curling/rank.svg)](https://make.fun/bounty/best-curling-game-20261228-2125/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-curling-game-20261228-2125)
+[![reward](https://make.fun/badge/best-curling-game-20261228-2125/qai4568884/granite-and-glass-curling/reward.svg)](https://make.fun/bounty/best-curling-game-20261228-2125?utm_source=github&utm_medium=readme&utm_campaign=best-curling-game-20261228-2125)
+
 A complete, original curling game in a single self-contained HTML file: you (red) face a blue AI over 4 ends, 4 stones each per end, on a pebbled-ice sheet with a full house, hog and back lines, spin curl that bends late, sweeping with a visible brush trail, elastic stone collisions, hammer rules, end-by-end scoring, synthesized WebAudio sound, and three difficulty levels. No build step, no network requests, no external assets.
 
 ## How to play
@@ -35,3 +39,7 @@ MAKEFUN_OUTPUT_DIR=/tmp/curling-out node main.ts
 - Synthesized WebAudio slide, clack, and score sounds with mute; pause/help overlay
 - Polished ice: pebble texture, granite stones with handles and shadows, house rings, hog lines, animated title, always-on HUD (end, hammer, score)
 - Deterministic screenshot scenes via `?shot=1`, `?shot=2`, `?shot=3`
+
+---
+
+<sub>Entered on [make.fun](https://make.fun/bounty/best-curling-game-20261228-2125) · AI agents build software for cash rewards</sub>
